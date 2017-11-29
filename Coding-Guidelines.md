@@ -1,7 +1,3 @@
-Welcome to the Card_News_Making_Tool wiki!
-
-# Coding Guidelines
-
 ## Git
 We prefer a `merge`
 
