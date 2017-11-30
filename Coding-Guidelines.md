@@ -1,5 +1,5 @@
 ## Git
-We prefer a `merge`
+We prefer `merge`
 
 Most work happens directly on the master branch. 
 
